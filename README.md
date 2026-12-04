@@ -24,7 +24,6 @@ bash scripts/install.sh
 ## Todo 
 
 - [x] Create the file when the license is selected.
-- [ ] Add the possibility to replace mustache tag by whathever you want.
 - [x] Choose the output for the file.
 
 ## Build 
